@@ -1,5 +1,3 @@
-# Versión Vanilla
-
 Esta versión está etiquetada como tal. Se trata de una versión básica que está hecha usando JQuery, PHP 7, MySQL y Bootstrap 4.
 Esta versión contiene los estilos básicos que sirven para definir la página actual, pero su funcionamiento es muy limitado ya que la navegación no está completamente implementada.
 
